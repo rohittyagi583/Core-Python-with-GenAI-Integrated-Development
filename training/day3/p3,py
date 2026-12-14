@@ -1,0 +1,10 @@
+#wfile=open('r1.log','w')
+#wfile.write('This is a log entry.\n')
+#wfile.close()
+
+Rfile=open('emp.csv','r')
+wfile=open('r1.log','a')
+s=Rfile.read()
+wfile.write(s)
+wfile.close()
+Rfile.close()
